@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moje CV - [Twoje Imię i Nazwisko]</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="profile-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-user"></i>
+                    </div>
+                </div>
+                <div class="header-text">
+                    <h1>Twoje Imię i Nazwisko</h1>
+                    <p class="tagline">Absolwent Informatyki | Junior Developer</p>
+                    <div class="contact-info">
+                        <p><i class="fas fa-birthday-cake"></i> 02.01.2002</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Rzeszów</p>
+                        <p><i class="fas fa-envelope"></i> twój.email@example.com</p>
+                        <p><i class="fas fa-phone"></i> +48 123 456 789</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul class="nav">
+                <li><a href="#about">O mnie</a></li>
+                <li><a href="#experience">Doświadczenie</a></li>
+                <li><a href="#education">Wykształcenie</a></li>
+                <li><a href="#projects">Projekty</a></li>
+                <li><a href="#skills">Umiejętności</a></li>
+                <li><a href="#languages">Języki</a></li>
+                <li><a href="#interests">Zainteresowania</a></li>
+                <li><a href="#contact">Kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section id="about" class="section">
+            <h2><i class="fas fa-user-circle"></i> O mnie</h2>
+            <p>Absolwent informatyki z tytułem inżyniera, obecnie kontynuujący studia magisterskie w kierunku Inżynierii Oprogramowania na Wyższej Szkole Informatyki i Zarządzania w Rzeszowie. Posiadam solidne podstawy w programowaniu, szczególnie w technologiach .NET, C# oraz tworzeniu aplikacji webowych.</p>
+            <p>Od ponad 4 lat pracuję na stanowisku drukarza, gdzie rozwinąłem umiejętności organizacji pracy, dbałości o szczegóły oraz efektywnej współpracy w zespole. Łączę doświadczenie praktyczne z wiedzą teoretyczną zdobytą podczas studiów, co pozwala mi na kompleksowe podejście do rozwiązywania problemów.</p>
+            <p>Aktywnie poszukuję możliwości rozwoju zawodowego w branży IT, gdzie mógłbym wykorzystać swoją pasję do programowania oraz chęć ciągłego uczenia się nowych technologii.</p>
+        </section>
+        <section id="experience" class="section">
+            <h2><i class="fas fa-briefcase"></i> Doświadczenie Zawodowe</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Drukarz</h3>
+                        <p class="company">Cyfrowa Foto Sp. z o.o., Zaczernie</p>
+                        <p class="date">11.2020 – obecnie (4 lata 11 mies.)</p>
+                        <ul>
+                            <li>Obsługa maszyn drukarskich oraz cyfrowych systemów druku wielkoformatowego</li>
+                            <li>Kontrola jakości produkcji oraz optymalizacja procesów roboczych w celu zwiększenia efektywności</li>
+                            <li>Współpraca z działem projektowym w zakresie przygotowania materiałów do druku</li>
+                            <li>Terminowa realizacja zleceń oraz utrzymanie wysokich standardów jakości</li>
+                            <li>Rozwiązywanie problemów technicznych oraz konserwacja sprzętu drukarskiego</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="section">
+            <h2><i class="fas fa-graduation-cap"></i> Wykształcenie</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Inżynieria oprogramowania</h3>
+                        <p class="company">Wyższa Szkoła Informatyki i Zarządzania w Rzeszowie</p>
+                        <p class="date">04.2025 – obecnie</p>
+                        <p>Studia magisterskie (II stopnia) | W trakcie</p>
+                        <p>Specjalizacja: Inżynieria oprogramowania</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Informatyka - Programowanie</h3>
+                        <p class="company">Wyższa Szkoła Informatyki i Zarządzania w Rzeszowie</p>
+                        <p class="date">10.2021 – 03.2025</p>
+                        <p>Studia inżynierskie (I stopnia) | Ukończone</p>
+                        <p>Specjalizacja: Programowanie</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <h2><i class="fas fa-laptop-code"></i> Projekty</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>AllAboutNail - System zarządzania salonem kosmetycznym</h3>
+                        <p class="date">Projekt główny | 2024-2025</p>
+                        <p>Aplikacja webowa do kompleksowego zarządzania salonem kosmetycznym specjalizującym się w usługach manicure i pedicure. Backend zbudowany w ASP.NET Core 6.0 z wykorzystaniem Entity Framework Core i SQL Server, implementujący RESTful API z wzorcami Repository i Service Layer. Frontend stworzony w React 18 z użyciem Material-UI, React Router, Axios i React Big Calendar. Aplikacja obejmuje system online rezerwacji wizyt, zarządzanie użytkownikami i pracownikami, panel administracyjny, dashboard pracownika oraz historię wizyt. Implementacja zabezpieczeń obejmuje JWT Authentication, ASP.NET Core Identity, Google OAuth 2.0 oraz autoryzację opartą na rolach (Admin/Employee/Client). Aplikacja posiada responsywny design (mobile-first), integrację z Google Maps, galerię usług oraz politykę prywatności z cookie banner.</p>
+                        <p>
+                            <i class="fas fa-globe"></i> <a href="https://allaboutnail.netlify.app/" target="_blank">Zobacz aplikację live</a> |
+                            <i class="fab fa-github"></i> <a href="https://github.com/" target="_blank">Zobacz kod na GitHub</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <h2><i class="fas fa-code"></i> Umiejętności Techniczne</h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3>Języki programowania</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">C#</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Technologie i frameworki</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">.NET Framework</span>
+                        <span class="skill-tag">ASP.NET Core</span>
+                        <span class="skill-tag">Entity Framework</span>
+                        <span class="skill-tag">MVC</span>
+                        <span class="skill-tag">React</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Bazy danych</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">SQL Server</span>
+                        <span class="skill-tag">T-SQL</span>
+                        <span class="skill-tag">MySQL</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Narzędzia</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">Visual Studio</span>
+                        <span class="skill-tag">VS Code</span>
+                        <span class="skill-tag">Azure DevOps</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="languages" class="section">
+            <h2><i class="fas fa-language"></i> Znajomość Języków</h2>
+            <div class="languages-container">
+                <div class="language-item">
+                    <div class="language-name">Ukraiński</div>
+                    <div class="language-level">Ojczysty</div>
+                    <div class="language-bar"><span data-width="100%" style="width: 0"></span></div>
+                </div>
+                <div class="language-item">
+                    <div class="language-name">Polski</div>
+                    <div class="language-level">Biegły w mowie i piśmie</div>
+                    <div class="language-bar"><span data-width="95%" style="width: 0"></span></div>
+                </div>
+                <div class="language-item">
+                    <div class="language-name">Angielski</div>
+                    <div class="language-level">Średniozaawansowany (komunikatywny,czytanie dokumentacji technicznej)</div>
+                    <div class="language-bar"><span data-width="65%" style="width: 0"></span></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="interests" class="section">
+            <h2><i class="fas fa-heart"></i> Zainteresowania</h2>
+            <div class="interests-container">
+                <div class="interest">
+                    <i class="fas fa-helicopter"></i>
+                    <h3>Drony FPV</h3>
+                    <p>Pasjonat budowy i konfiguracji dronów wyścigowych FPV. Samodzielne składanie podzespołów, programowanie kontrolerów lotu oraz latanie w trybie akrobatycznym.</p>
+                </div>
+                <div class="interest">
+                    <i class="fas fa-mountain"></i>
+                    <h3>Turystyka górska</h3>
+                    <p>Piesze wędrówki w górach. Eksploracja szlaków górskich.</p>
+                </div>
+                <div class="interest">
+                    <i class="fas fa-volleyball-ball"></i>
+                    <h3>Siatkówka</h3>
+                    <p>Aktywna gra rekreacyjna w siatkówkę halową. Rozwój umiejętności zespołowych i kondycji fizycznej.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <h2><i class="fas fa-envelope"></i> Kontakt</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <p><i class="fas fa-envelope"></i> twój.email@example.com</p>
+                    <p><i class="fas fa-phone"></i> +48 123 456 789</p>
+                    <p><i class="fab fa-github"></i> <a href="https://github.com/" target="_blank">github.com/TwojProfil</a></p>
+                </div>
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Imię i nazwisko" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Twój email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Twoja wiadomość" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Wyślij wiadomość</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Twoje Imię i Nazwisko. Wszelkie prawa zastrzeżone.</p>
+            <div class="social-links">
+                <a href="https://github.com/" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+
+    <script src="script.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function() {
+            emailjs.init("YOUR_PUBLIC_KEY"); // Zastąp tymczasowym kluczem
+        })();
+    </script>
+</body>
+</html>

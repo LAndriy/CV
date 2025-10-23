@@ -66,7 +66,7 @@ document.addEventListener('DOMContentLoaded', function() {
             submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Wysyłanie...';
             
             // Wysyłka przez EmailJS
-            emailjs.sendForm('YOUR_SERVICE_ID', 'YOUR_TEMPLATE_ID', contactForm)
+            emailjs.sendForm('service_fyxy095', 'template_ghsllkh', contactForm)
                 .then(function(response) {
                     console.log('SUCCESS!', response.status, response.text);
                     // Sukces - wyświetl komunikat

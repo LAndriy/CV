@@ -430,6 +430,10 @@ h2 i {
     align-items: start;
 }
 
+.contact-info {
+    width: 70%;
+}
+
 .contact-info p {
     margin-bottom: 0.8rem;
     display: flex;
